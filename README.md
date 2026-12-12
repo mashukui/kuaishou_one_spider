@@ -1,12 +1,12 @@
 <div align="center">
 
-# kuaishou_one_spider
+# 快手聚合采集软件 · kuaishou_one_spider
 
 [![Release](https://img.shields.io/github/v/release/mashukui/kuaishou_one_spider?style=flat)](https://github.com/mashukui/kuaishou_one_spider/releases) [![最近更新](https://img.shields.io/github/release-date/mashukui/kuaishou_one_spider?style=flat)](https://github.com/mashukui/kuaishou_one_spider/releases) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS-blue?style=flat)
 
 </div>
 
-> 🔥 快手数据采集工具 / Kuaishou crawler GUI，支持关键词作品采集、评论采集、作品详情采集、主页作品采集、视频下载、CSV 导出和链接转换。
+> 🔥 快手数据采集工具 / Kuaishou crawler GUI，支持关键词作品采集、评论采集、主页作品采集、视频下载、CSV导出和链接转换。
 >
 > 💡 支持 Windows/macOS，无需配置Python环境；仓库用于软件介绍、版本发布、使用说明和问题反馈，完整源码暂不公开。
 >
