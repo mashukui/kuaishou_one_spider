@@ -285,7 +285,4 @@ Users are solely responsible for risks and liabilities caused by improper use.
 <img width="573" height="196" alt="二维码-公众号放底部v4" src="https://github.com/user-attachments/assets/0ee61a5c-4091-4d54-b824-273e111b1f75" />
 
 ---
-
-<p align="center">
-More collection tools (Douyin / Xiaohongshu / Weibo / PGY / YouTube, 7 in total): <a href="https://mgnb.pro">马哥数据采集工坊 (mgnb.pro)</a>
-</p>
+More collection tools (Douyin / Xiaohongshu / Weibo / PGY / YouTube): <a href="https://mgnb.pro">马哥数据采集工坊 (mgnb.pro)</a>
