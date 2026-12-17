@@ -284,4 +284,4 @@ cookie 用于让软件以当前账号状态访问平台数据。请使用自己�
 <img width="573" height="196" alt="二维码-公众号放底部v4" src="https://github.com/user-attachments/assets/7508c875-4df8-4442-a532-a2a9d10b1833" />
 
 ---
-更多采集工具（抖音 / 小红书 / 微博 / 蒲公英 / 油管）：<a href="https://mgnb.pro">马哥数据采集工坊</a>
+更多采集工具（抖音 / 小红书 / 微博 / 快手 / 油管）：<a href="https://mgnb.pro">马哥数据采集工坊</a>
