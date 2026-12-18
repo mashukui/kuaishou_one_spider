@@ -4,11 +4,9 @@
 
 [![Release](https://img.shields.io/github/v/release/mashukui/kuaishou_one_spider?style=flat)](https://github.com/mashukui/kuaishou_one_spider/releases) [![Last Update](https://img.shields.io/github/release-date/mashukui/kuaishou_one_spider?style=flat)](https://github.com/mashukui/kuaishou_one_spider/releases) ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=flat)
 
-</div>
+[Download Latest Release](https://github.com/mashukui/kuaishou_one_spider/releases/) · [Video Demo](https://www.bilibili.com/video/BV1psRfBkEot/) · [Homepage](https://mashukui.github.io/kuaishou_one_spider/) · [Purchase Access](https://mgnb.pro/product/kuaishou)
 
-> Kuaishou scraper supporting keyword videos, comments, video details, profile videos, video download, and link conversion.
->
-> [Download Latest Release](https://github.com/mashukui/kuaishou_one_spider/releases/) | [Video Demo](https://www.bilibili.com/video/BV1psRfBkEot/) | [Homepage](https://mashukui.github.io/kuaishou_one_spider/) | [Purchase Access](https://mgnb.pro/product/kuaishou)
+</div>
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>

@@ -4,11 +4,9 @@
 
 [![Release](https://img.shields.io/github/v/release/mashukui/kuaishou_one_spider?style=flat)](https://github.com/mashukui/kuaishou_one_spider/releases) [![最近更新](https://img.shields.io/github/release-date/mashukui/kuaishou_one_spider?style=flat)](https://github.com/mashukui/kuaishou_one_spider/releases) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS-blue?style=flat)
 
-</div>
+[下载最新版](https://github.com/mashukui/kuaishou_one_spider/releases/) · [使用演示](https://www.bilibili.com/video/BV1psRfBkEot/) · [产品主页](https://mashukui.github.io/kuaishou_one_spider/) · [开通使用](https://mgnb.pro/product/kuaishou)
 
-> 快手爬虫软件，支持关键词作品、评论、作品详情、主页作品采集，以及视频下载和链接转换。
->
-> [下载最新版](https://github.com/mashukui/kuaishou_one_spider/releases/) | [使用演示](https://www.bilibili.com/video/BV1psRfBkEot/) | [产品主页](https://mashukui.github.io/kuaishou_one_spider/) | [开通使用](https://mgnb.pro/product/kuaishou)
+</div>
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
