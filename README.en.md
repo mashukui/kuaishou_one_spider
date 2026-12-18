@@ -16,19 +16,6 @@
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-## Overview
-
-`kuaishou_one_spider` is a desktop GUI tool designed for Kuaishou data collection scenarios. It combines keyword video collection, comment collection, video detail collection, creator profile video collection, and link conversion into one client. Users do not need to install or configure a Python environment. Download the client, log in, and start using it.
-
-It is suitable for the following scenarios:
-
-| Scenario | Description |
-| --- | --- |
-| Lead generation | Collect potential leads from comments under industry, brand, or competitor-related videos |
-| Public opinion analysis | Collect keyword-related videos and comments for hot event tracking, propagation analysis, and reputation analysis |
-| Content research | Analyze popular videos, topic tags, interaction data, and viral content directions |
-| Kuaishou operations | Convert profile links, Kuaishou IDs, uids, and video links between different formats, and archive collected data |
-
 ## Table of Contents
 
 - [Features](#features)
@@ -43,6 +30,19 @@ It is suitable for the following scenarios:
 - [FAQ](#faq)
 - [Compliance Statement](#%EF%B8%8F-compliance-statement)
 - [Get the Software](#get-the-software)
+
+## Overview
+
+`kuaishou_one_spider` is a desktop GUI tool designed for Kuaishou data collection scenarios. It combines keyword video collection, comment collection, video detail collection, creator profile video collection, and link conversion into one client. Users do not need to install or configure a Python environment. Download the client, log in, and start using it.
+
+It is suitable for the following scenarios:
+
+| Scenario | Description |
+| --- | --- |
+| Lead generation | Collect potential leads from comments under industry, brand, or competitor-related videos |
+| Public opinion analysis | Collect keyword-related videos and comments for hot event tracking, propagation analysis, and reputation analysis |
+| Content research | Analyze popular videos, topic tags, interaction data, and viral content directions |
+| Kuaishou operations | Convert profile links, Kuaishou IDs, uids, and video links between different formats, and archive collected data |
 
 ## Features
 
