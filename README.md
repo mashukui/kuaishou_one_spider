@@ -6,9 +6,7 @@
 
 </div>
 
-> 快手数据采集工具 / Kuaishou crawler GUI，支持关键词作品采集、评论采集、主页作品采集、视频下载、CSV导出和链接转换。
->
-> 支持 Windows/macOS，无需配置Python环境；仓库用于软件介绍、版本发布、使用说明和问题反馈，完整源码暂不公开。
+> 快手爬虫软件，支持关键词作品、评论、作品详情、主页作品采集，以及视频下载和链接转换。
 >
 > [下载最新版](https://github.com/mashukui/kuaishou_one_spider/releases/) | [使用演示](https://www.bilibili.com/video/BV1psRfBkEot/) | [产品主页](https://mashukui.github.io/kuaishou_one_spider/) | [开通使用](https://mgnb.pro/product/kuaishou)
 
